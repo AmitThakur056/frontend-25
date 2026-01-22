@@ -10,7 +10,7 @@
       secret: 'sooper secret',
       resave: false,
       saveUninitialized: true
-    },
+    },     
 
     session_redis: {
       store: new RedisStore({host: "session-db"}),
